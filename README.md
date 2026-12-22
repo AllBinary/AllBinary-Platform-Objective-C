@@ -26,3 +26,10 @@ Travis Berthelot travisberthelot@allbinary.com
 ## Instructions
 
 Use the instructions from https://github.com/AllBinary/AllBinary-Platform
+
+<!-- polyglot-cards -->
+## Language Honors
+
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/BradCox_ObjectiveC.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/BradCox_ObjectiveC.png" width="310" alt="Brad Cox — Objective-C"></a>
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/TomLove_ObjectiveC.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/TomLove_ObjectiveC.png" width="310" alt="Tom Love — Objective-C"></a>
+<!-- /polyglot-cards -->
